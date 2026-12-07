@@ -18,7 +18,7 @@ export default defineConfig({
 						'{"DEFAULT": {"TOKEN":"test_token", "CHANNEL_ID": "test_channel_id"}, "CAT_BOT": {"TOKEN":"test_token_cat", "CHANNEL_ID":"test_channel_id_cat"}}',
 				},
 			},
-			experimental: { newConfig: true },
+			config: true,
 		}),
 	],
 	test: {
